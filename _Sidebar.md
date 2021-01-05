@@ -4,3 +4,8 @@
 ***
 ### [How to Use]()
 - [How to Set up a Camera]()
+- [How to Set up a Camera](#How-to-Set-up-a-Camera)
+- [What is mean of OnReticleEnter, OnReticleStay, etc](#What-is-mean-of-OnReticleEnter,-OnReticleStay,-etc)
+- [How to Set up an Interactive Item or UI](#How-to-Set-up-an-Interactive-Item-or-UI)
+- [How to Change the Platform](#How-to-Change-the-Platform)
+- [Easily changeable options](#Easily-changeable-options)
