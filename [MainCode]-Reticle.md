@@ -1,3 +1,6 @@
+## Overview
+The Reticle class manages UIs that shows gazing time to interact with objects
+
 ## fillInTime()
 fillInTime is called when a user looks at an interactive object.  
 Initialize the amount that has been filled and change filling to true to indicate that it is being filled.  
