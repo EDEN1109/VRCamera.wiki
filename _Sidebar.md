@@ -14,7 +14,6 @@
 ### [What is the development process](#What-is-the-development-process)
 
 
-***
 # 한국어
 ### [Home](#https://github.com/EDEN1109/VRCamera/wiki)
 
