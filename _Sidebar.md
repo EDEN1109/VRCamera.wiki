@@ -25,7 +25,7 @@
 
 ***
 # 한국어
-### [Home](https://github.com/EDEN1109/VRCamera/wiki/홈)
+### [홈](https://github.com/EDEN1109/VRCamera/wiki/홈)
 
 ### 사용 방법
 - [카메라 세팅](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
