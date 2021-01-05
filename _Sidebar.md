@@ -9,12 +9,12 @@
 - [Easily changeable options](https://github.com/EDEN1109/VRCamera/wiki/Easily-changeable-options)
 
 ### [What is the development process?](https://github.com/EDEN1109/VRCamera/wiki/What-is-the-development-process%3F)
-- [Namespace selection criteria](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+- [Namespace selection criteria](https://github.com/EDEN1109/VRCamera/wiki/Namespace-selection-criteria)
 - UML Diagram
-   - [Camera](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-   - [Handler](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-   - [Platforms](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-   - [Interaction](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+   - [Camera](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Camera)
+   - [Handler](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Handler)
+   - [Interaction](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Interaction)
+   - [Platforms](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Platforms)
 - Function and Main Codes
    - [PlaygroundManager](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
    - [PlatformsSetting](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
