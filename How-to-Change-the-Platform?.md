@@ -11,13 +11,13 @@
 ***
 There is two way.
 
-**First**, Change platform before running
+## **First**, Change platform before running
 1. Click on "Player" in the scene.
 2. Change Platforms in "PlaygroundManager" script.
 
 ![Select Platform](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/selectPlatforms.png)
 
-**Second**, Change platform while running
+## **Second**, Change platform while running
 1. Find "SwitchPlatforms" script.
 
 ![Script locate](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/SwitchPlatformLocate.png)
