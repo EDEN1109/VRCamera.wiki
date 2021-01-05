@@ -1,6 +1,6 @@
 Prefab of platforms and Transform of players are pre-assigned before running through SerializeField for optimization.
 
-```{.cs}
+```cs
         public void SwitchPlatform(Platforms switchPlatform)
         {
             if (currentPlatform != switchPlatform)
