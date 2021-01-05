@@ -1,4 +1,4 @@
-## fillInTime 
+## fillInTime()
 fillInTime is called when a user looks at an interactive object.  
 Initialize the amount that has been filled and change filling to true to indicate that it is being filled.  
 
@@ -15,7 +15,7 @@ public void fillInTime(VRInteractive interactive)
 }
 ```
 
-## stopFilling
+## stopFilling()
 stopFilling is called when a user stops gazing at an object.  
 Set the interaction object to null and initialize the filled amount to zero.  
 
@@ -34,7 +34,7 @@ public void stopFilling()
 }
 ```
 
-## Update
+## Update()
 If the rising amount is greater than or equal to 1, change isFilled to true to run the reticleFullFilled function of the object being gazed.
 
 ```cs
