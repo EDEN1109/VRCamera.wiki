@@ -15,7 +15,7 @@
    - [Handler](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Handler)
    - [Interaction](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Interaction)
    - [Platforms](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Platforms)
-- Function and Main Codes
+- Main Codes
    - [PlaygroundManager](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
    - [PlatformsSetting](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
    - [Reticle](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
