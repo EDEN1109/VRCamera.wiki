@@ -18,6 +18,6 @@ Simply,
 
 3. Add "Player" to the Scene.
 
-![This is Example](https://drive.google.com/uc?export=download&id=1b4p1hWegZrOLYj3hXfT0jVUJQ53RMqbI)
+![This is Example](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/addPlayer.png)
 
 Now You can use VRCamera!
