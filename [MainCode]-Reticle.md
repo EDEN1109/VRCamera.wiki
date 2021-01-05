@@ -1,3 +1,7 @@
+## fillInTime 
+fillInTime is called when a user looks at an interactive object.  
+Initialize the amount that has been filled and change filling to true to indicate that it is being filled.  
+
 ```cs
 public void fillInTime(VRInteractive interactive)
 {
@@ -9,7 +13,15 @@ public void fillInTime(VRInteractive interactive)
    filling = true;
    this.interactive = interactive;
 }
+```
 
+## stopFilling
+stopFilling is called when a user stops gazing at an object.  
+Set the interaction object to null and initialize the filled amount to zero.  
+
+> The reason why fillInTime and stopFilling duplicate initialize the filled amount is that looking at the same clone object can cause problems where the filled amount is not initialized.  
+
+```cs
 public void stopFilling()
 {
    filling = false;
@@ -20,7 +32,12 @@ public void stopFilling()
       m_Images[i].fillAmount = 0;
    }
 }
+```
 
+## Update
+If the rising amount is greater than or equal to 1, change isFilled to true to run the reticleFullFilled function of the object being gazed.
+
+```cs
 private void Update()
 {
    if (filling)
@@ -43,15 +60,3 @@ private void Update()
    }
 }
 ```
-## fillInTime 
-fillInTime is called when a user looks at an interactive object.  
-Initialize the amount that has been filled and change filling to true to indicate that it is being filled.  
-
-## stopFilling
-stopFilling is called when a user stops gazing at an object.  
-Set the interaction object to null and initialize the filled amount to zero.  
-
-> The reason why fillInTime and stopFilling duplicate initialize the filled amount is that looking at the same clone object can cause problems where the filled amount is not initialized.  
-
-## Update
-If the rising amount is greater than or equal to 1, change isFilled to true to run the reticleFullFilled function of the object being gazed.
