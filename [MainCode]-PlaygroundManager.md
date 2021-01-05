@@ -1,6 +1,6 @@
 Prefab of platforms and Transform of players are pre-assigned before running through SerializeField for optimization.
 
-## SwitchPlatform
+## SwitchPlatform(Platforms switchPlatform)
 Delete the existing platform's Setting Code to create the entered platform.  
 Call SetPlaySetting to change the value of the current platform to the changed platform, It run (PlatformName)Set Function.  
 ```cs
@@ -34,7 +34,7 @@ public void SwitchPlatform(Platforms switchPlatform)
 }
 ```
 
-## (PlatformName)Set
+## (PlatformName)Set()
 (PlatformName)Set Function creates a camera for the platform, and changes it to a child of the "Player" object.  
 
 And add the platform setting code to the Player object.
