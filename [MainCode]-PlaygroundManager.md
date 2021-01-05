@@ -31,7 +31,7 @@ public void SwitchPlatform(Platforms switchPlatform)
 }
 ```
 Delete the existing platform's Setting Code to create the entered platform.  
-
+  
 ```cs
 private void UnityEditorSet()
 {
