@@ -10,7 +10,7 @@
 
 ***
 ## Intuitive
-Many team members and numerous VR contents had to be ported to various platforms in a short period of time, tools were needed to understand not only developers but also designers without explains.
+Four team members and more than 20 VR contents had to be ported to various platforms (Tablet, Mobile, Google Cardboard, PC, Web, etc.) in a short period of time (Only one week), they needed tools to understand not only developers but also designers.
 
 ## Universally Available And Expandable Software
 We did not know what functions would be required for each content, so it had to be **universally available** and **expandable** was also an important factor.
