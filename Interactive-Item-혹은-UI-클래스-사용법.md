@@ -1,0 +1,39 @@
+Interactive item and UI do not differ in script.
+But use different scripts that override the same parent to separate the two objects from each other.
+
+You can modify each script to give the difference between objects.
+
+> The item or UI must have a collider with IsTrigger false.
+> If the item or UI doesn't have a collider, you can't add a script.
+
+1. Add VRInteractiveItem or VRInteractiveUI script to your items.
+ 
+ ![Script locate](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/interactiveItemLocate.png) ![Script locate](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/interactiveUILocate.png)
+ 
+2. Create or Add Events to the appropriate UnityEvents(OnReticleEnter, OnReticleStay, etc).
+
+<img src = "https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/interactiveItem.png" width="40%"> <img src = "https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/interactiveUI.png" width="40%">
+
+***
+> Content
+- [**Home**](https://github.com/EDEN1109/VRCamera/wiki)
+- [**How to Use?**](https://github.com/EDEN1109/VRCamera/wiki/How-to-Use%3F)
+	- [How to Set up a Camera?](#How-to-Set-up-a-Camera)
+	- [What is mean of OnReticleEnter, OnReticleStay, etc?](#What-is-mean-of-OnReticleEnter,-OnReticleStay,-etc)
+	- [How to Set up an Interactive Item or UI?](#How-to-Set-up-an-Interactive-Item-or-UI)
+	- [How to Change the Platform?](#How-to-Change-the-Platform)
+	- [Easily changeable options](#Easily-changeable-options)
+- [**What is the development process?**](https://github.com/EDEN1109/VRCamera/wiki/What-is-the-development-process%3F)
+   - [Namespace selection criteria](https://github.com/EDEN1109/VRCamera/wiki/Namespace-selection-criteria)
+   - UML Diagram
+      - [Camera](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Camera)
+      - [Handler](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Handler)
+      - [Interaction](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Interaction)
+      - [Platforms](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Platforms)
+   - Main Codes
+      - [PlaygroundManager](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-PlaygroundManager)
+      - [PlatformsSetting](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-PlatformsSetting)
+      - [Reticle](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-Reticle)
+      - [VREyeRaycaster](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-VREyeRaycaster)
+      - [VRInput](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-VRInput)
+      - [VRInteractive](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-VRInteractive)
