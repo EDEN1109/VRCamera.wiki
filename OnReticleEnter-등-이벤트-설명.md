@@ -1,0 +1,44 @@
+### OnReticleEnter
+- The central Reticle enters the object's Collider area.
+### OnReticleStay
+- The central Reticle stays in the object's Collider area.
+### OnReticleExit
+- The central Reticle exits the object's Collider area.
+### OnReticleFullFilled
+- The central Reticle is now filled in the object's Collider area.
+> Mouse option is only available on PC and Unity Editor.
+> There are two types of mouse events: applied to "Player" or an object.
+> 
+> The contents of parentheses are for the event applied to the object.
+### OnMouseClick
+- Click the mouse once (while looking at the object).
+### OnMouseDoubleClick
+- Double-click the mouse (while looking at the object).
+### OnMouseUp
+- Release mouse click (while looking at object).
+### OnMouseDown
+- Push the mouse (while looking at the object).
+
+***
+> Content
+- [**Home**](https://github.com/EDEN1109/VRCamera/wiki)
+- [**How to Use?**](https://github.com/EDEN1109/VRCamera/wiki/How-to-Use%3F)
+	- [How to Set up a Camera?](#How-to-Set-up-a-Camera)
+	- [What is mean of OnReticleEnter, OnReticleStay, etc?](#What-is-mean-of-OnReticleEnter,-OnReticleStay,-etc)
+	- [How to Set up an Interactive Item or UI?](#How-to-Set-up-an-Interactive-Item-or-UI)
+	- [How to Change the Platform?](#How-to-Change-the-Platform)
+	- [Easily changeable options](#Easily-changeable-options)
+- [**What is the development process?**](https://github.com/EDEN1109/VRCamera/wiki/What-is-the-development-process%3F)
+   - [Namespace selection criteria](https://github.com/EDEN1109/VRCamera/wiki/Namespace-selection-criteria)
+   - UML Diagram
+      - [Camera](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Camera)
+      - [Handler](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Handler)
+      - [Interaction](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Interaction)
+      - [Platforms](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Platforms)
+   - Main Codes
+      - [PlaygroundManager](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-PlaygroundManager)
+      - [PlatformsSetting](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-PlatformsSetting)
+      - [Reticle](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-Reticle)
+      - [VREyeRaycaster](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-VREyeRaycaster)
+      - [VRInput](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-VRInput)
+      - [VRInteractive](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-VRInteractive)
