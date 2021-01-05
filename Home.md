@@ -2,6 +2,18 @@ VRCamera was developed to make it easy to change the platform of VR contents suc
 
 This Wiki explains the usage and development process of VRCamera.
 
+# Languages ​​supported by Wiki
+
+List of languages ​​supported by Wiki.
+The default language is set to English, and you can click the link to view the Wiki in a supported language.
+
+Wiki가 지원하는 언어 목록입니다.
+기본 언어는 영어로 설정되어 있으며, 링크를 클릭해 지원하는 언어로 Wiki를 볼 수 있습니다.
+
+- [한글 Wiki 바로가기](https://github.com/EDEN1109/VRCamera/wiki/홈)
+- [Go to English version Wiki](https://github.com/EDEN1109/VRCamera/wiki)
+
+***
 > Content
 - [**Home**](https://github.com/EDEN1109/VRCamera/wiki)
 - [**How to Use?**](https://github.com/EDEN1109/VRCamera/wiki/How-to-Use%3F)
@@ -18,21 +30,9 @@ This Wiki explains the usage and development process of VRCamera.
       - [Interaction](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Interaction)
       - [Platforms](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Platforms)
    - Main Codes
-      - [PlaygroundManager](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-      - [PlatformsSetting](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-      - [Reticle](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-      - [VREyeRaycaster](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-      - [VRInput](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-      - [VRInteractive](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-      - [About Camera](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-
-# Languages ​​supported by Wiki
-
-List of languages ​​supported by Wiki.
-The default language is set to English, and you can click the link to view the Wiki in a supported language.
-
-Wiki가 지원하는 언어 목록입니다.
-기본 언어는 영어로 설정되어 있으며, 링크를 클릭해 지원하는 언어로 Wiki를 볼 수 있습니다.
-
-- [한글 Wiki 바로가기](https://github.com/EDEN1109/VRCamera/wiki/홈)
-- [Go to English version Wiki](https://github.com/EDEN1109/VRCamera/wiki)
+      - [PlaygroundManager](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-PlaygroundManager)
+      - [PlatformsSetting](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-PlatformsSetting)
+      - [Reticle](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-Reticle)
+      - [VREyeRaycaster](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-VREyeRaycaster)
+      - [VRInput](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-VRInput)
+      - [VRInteractive](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-VRInteractive)
