@@ -1,0 +1,27 @@
+There is two way.
+
+**First**, Change platform before running
+1. Click on "Player" in the scene.
+2. Change Platforms in "PlaygroundManager" script.
+
+![Select Platform](https://drive.google.com/uc?export=download&id=1jZ6qeD8JWPG5WbUi1prdJJbSh8q7GvIB)
+
+**Second**, Change platform while running
+1. Find "SwitchPlatforms" script.
+
+![Script locate](https://drive.google.com/uc?export=download&id=1Pg7_T7BkOiKEoAgB1CN_bV_IRTRNuCdY)
+
+2. Add "SwitchPlatforms" script to anything you want.
+3. Set "PlaygroundManager" of "SwitchPlatforms" script to the "Player"'s "PlaygroundManager".
+
+![Set PlaygroundManager](https://drive.google.com/uc?export=download&id=1P8olxwRJW4_Td_846-oo-YSznNNyrCsq)
+
+4. Add "VRInteractiveItem" or "VRInteractiveUI" script to Item or UI.
+5. Add Events to the appropriate UnityEvents(OnReticleEnter, OnReticleStay, etc).
+6. Set the object to the object to which "SwitchPlatforms" script was added.
+
+![Set Object](https://drive.google.com/uc?export=download&id=1S1MfPYW2KgBMg43s7wZQnXZlNEPFFweI)
+
+7. Set the  Event to one of the OnClick Events of "SwitchPlatforms" script.
+
+![Set Event](https://drive.google.com/uc?export=download&id=18_HHYBuGG_yk75O3WPRr6ZWf8mSfIpqk)
