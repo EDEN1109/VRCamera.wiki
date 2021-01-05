@@ -1,3 +1,6 @@
+## Overview
+The VRInput class detects and runs mouse click events. 
+
 ## CheckInput()
 ### When Press Down
 As soon as you Press down the Fire1 button (left-click), run actions stored in OnMouseDown.  
