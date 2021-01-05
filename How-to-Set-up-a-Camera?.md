@@ -14,7 +14,7 @@ Simply,
 1. Remove the existing "MainCamera"
 2. Find "Player" from the Prefabs folder
 
-![Player prefab locate](https://drive.google.com/uc?export=download&id=18GIv8DUrRnk_Z80x7uoq5RlfeN-wxa7o)
+![Player prefab locate](Wiki/Images/How-to-Use/PlayerLocate.png)
 
 3. Add "Player" to the Scene.
 
