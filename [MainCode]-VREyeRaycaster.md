@@ -1,4 +1,4 @@
-## EyeRaycast
+## EyeRaycast()
 EyeRaycast is a function that detects objects by Raycast and runs UnityEvent according to the results.  
 
 If you are using VR such as Google Cardboard, the focus will change, so change the target point of Ray.  
@@ -73,7 +73,7 @@ else
 }
 ```
 
-## DeactiveLastInteractive
+## DeactiveLastInteractive()
 Runs the ReticleExit event for previously hit objects.  
 
 ```cs
