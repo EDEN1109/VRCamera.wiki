@@ -16,12 +16,12 @@
    - [Interaction](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Interaction)
    - [Platforms](https://github.com/EDEN1109/VRCamera/wiki/%5BUMLDiagram%5D-Platforms)
 - Main Codes
-   - [PlaygroundManager](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-   - [PlatformsSetting](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-   - [Reticle](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-   - [VREyeRaycaster](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-   - [VRInput](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-   - [VRInteractive](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+   - [PlaygroundManager](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-PlaygroundManager)
+   - [PlatformsSetting](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-PlatformsSetting)
+   - [Reticle](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-Reticle)
+   - [VREyeRaycaster](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-VREyeRaycaster)
+   - [VRInput](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-VRInput)
+   - [VRInteractive](https://github.com/EDEN1109/VRCamera/wiki/%5BMainCode%5D-VRInteractive)
 
 ***
 # 한국어
