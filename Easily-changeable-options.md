@@ -27,6 +27,16 @@ There are options that can be adjusted by simply changing the check status or va
 
 ![VREyeRaycaster Set](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/VREyeRaycasterSet.png)
 
+## PlatformsSetting
+### PCSetting and UnitySetting
+- You can change screen rotation speed by changing value of Rot Speed.
+- In UnitySetting, You can also change moving speed by changing value of Move Speed.
+![PC Setting](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/PCSetting.png) ![Unity Setting](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/UnityEditorSetting.png)
+
+### TabletSetting
+- You can change screen rotation speed by changing value of Touch Move Speed.
+![Tablet Setting](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/TabletSetting.png)
+
 ***
 > Content
 - [**Home**](https://github.com/EDEN1109/VRCamera/wiki)
