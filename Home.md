@@ -11,6 +11,20 @@ This Wiki explains the usage and development process of VRCamera.
 	- [How to Change the Platform?](#How-to-Change-the-Platform)
 	- [Easily changeable options](#Easily-changeable-options)
 - [**What is the development process?**](#What-is-the-development-process)
+- [Namespace selection criteria](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+   - UML Diagram
+      - [Camera](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+      - [Handler](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+      - [Platforms](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+      - [Interaction](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+   - Main Codes
+      - [PlaygroundManager](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+      - [PlatformsSetting](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+      - [Reticle](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+      - [VREyeRaycaster](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+      - [VRInput](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+      - [VRInteractive](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+      - [About Camera](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
 
 # Languages ​​supported by Wiki
 
