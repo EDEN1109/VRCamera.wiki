@@ -29,7 +29,7 @@
 
 ### 사용 방법
 - [카메라 세팅](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-- [OnReticleEnter, OnReticleStay 등 이벤트 설명](https://github.com/EDEN1109/VRCamera/wiki/What-is-mean-of-OnReticleEnter,-OnReticleStay,-etc%3F)
+- [OnReticleEnter 등 이벤트 설명](https://github.com/EDEN1109/VRCamera/wiki/What-is-mean-of-OnReticleEnter,-OnReticleStay,-etc%3F)
 - [Interactive Item 혹은 UI 클래스 사용법](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-an-Interactive-Item-or-UI%3F)
 - [플랫폼 변경 방법](https://github.com/EDEN1109/VRCamera/wiki/How-to-Change-the-Platform%3F)
 - [쉽게 변경 가능한 옵션들](https://github.com/EDEN1109/VRCamera/wiki/Easily-changeable-options)
