@@ -1,5 +1,6 @@
 # English
-### [Home](https://github.com/EDEN1109/VRCamera/wiki)  
+### [Home](https://github.com/EDEN1109/VRCamera/wiki)
+
 ### [How to Use?](https://github.com/EDEN1109/VRCamera/wiki/How-to-Use%3F)
 - [How to Set up a Camera?](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
 - [What is mean of OnReticleEnter, OnReticleStay, etc?](https://github.com/EDEN1109/VRCamera/wiki/What-is-mean-of-OnReticleEnter,-OnReticleStay,-etc%3F)
@@ -7,7 +8,6 @@
 - [How to Change the Platform?](https://github.com/EDEN1109/VRCamera/wiki/How-to-Change-the-Platform%3F)
 - [Easily changeable options](https://github.com/EDEN1109/VRCamera/wiki/Easily-changeable-options)
 
-***
 ### [What is the development process?](https://github.com/EDEN1109/VRCamera/wiki/What-is-the-development-process%3F)
 - [Namespace selection criteria](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
 - UML Diagram
@@ -24,6 +24,7 @@
    - [VRInteractive](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
    - [About Camera](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
 
+***
 # 한국어
 ### [Home](#https://github.com/EDEN1109/VRCamera/wiki/홈)
 
