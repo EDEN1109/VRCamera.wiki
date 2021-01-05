@@ -30,8 +30,10 @@ public void SwitchPlatform(Platforms switchPlatform)
    }
 }
 ```
+## SwitchPlatform
 Delete the existing platform's Setting Code to create the entered platform.  
-  
+Call SetPlaySetting to change the value of the current platform to the changed platform, It run (PlatformName)Set Function.  
+
 ```cs
 private void UnityEditorSet()
 {
@@ -41,7 +43,7 @@ private void UnityEditorSet()
    player.gameObject.AddComponent<UnityEditorSetting>();
 }
 ```
+## (PlatformName)Set
+(PlatformName)Set Function creates a camera for the platform, and changes it to a child of the "Player" object.  
 
-Call SetPlaySetting to change the value of the current platform to the changed platform, create a camera for the platform, and change it to a child of the "Player" object.  
-
-Add the platform setting code to the Player object.
+And add the platform setting code to the Player object.
