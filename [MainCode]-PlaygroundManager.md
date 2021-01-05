@@ -1,6 +1,5 @@
 ## Overview
 PlaygroundManager is a class that manages platform statues and main camera, various settings for the camera.  
-
 Prefab of platforms and Transform of players are pre-assigned before running through SerializeField for optimization.
 
 ## SwitchPlatform(Platforms switchPlatform)
