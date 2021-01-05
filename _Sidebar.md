@@ -11,7 +11,10 @@
 
 ***
 ### [What is the development process?](https://github.com/EDEN1109/VRCamera/wiki/What-is-the-development-process%3F)
-
+- [UML Diagram](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+- [Namespace selection criteria](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+- [Function and Main Codes of each class](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+ - [CameraFieldView]()
 
 # 한국어
 ### [Home](#https://github.com/EDEN1109/VRCamera/wiki/홈)
