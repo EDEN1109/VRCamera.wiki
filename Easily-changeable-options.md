@@ -34,7 +34,7 @@ There are options that can be adjusted by simply changing the check status or va
 ![PC Setting](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/PCSetting.png) ![Unity Setting](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/UnityEditorSetting.png)
 
 ### TabletSetting
-- You can change screen rotation speed by changing value of Touch Move Speed.
+- You can change screen rotation speed by changing value of Touch Move Speed.  
 ![Tablet Setting](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/TabletSetting.png)
 
 ***
