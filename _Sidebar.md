@@ -25,7 +25,7 @@
 
 ***
 # 한국어
-### [Home](#https://github.com/EDEN1109/VRCamera/wiki/홈)
+### [Home](https://github.com/EDEN1109/VRCamera/wiki/홈)
 
 ***
 ### [How to Use?]()
