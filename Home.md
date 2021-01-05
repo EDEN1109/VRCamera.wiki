@@ -11,7 +11,7 @@ This Wiki explains the usage and development process of VRCamera.
 	- [How to Change the Platform?](#How-to-Change-the-Platform)
 	- [Easily changeable options](#Easily-changeable-options)
 - [**What is the development process?**](#What-is-the-development-process)
-- [Namespace selection criteria](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
+   - [Namespace selection criteria](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
    - UML Diagram
       - [Camera](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
       - [Handler](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
