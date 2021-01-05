@@ -22,7 +22,6 @@
    - [VREyeRaycaster](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
    - [VRInput](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
    - [VRInteractive](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
-   - [About Camera](https://github.com/EDEN1109/VRCamera/wiki/How-to-Set-up-a-Camera%3F)
 
 ***
 # 한국어
