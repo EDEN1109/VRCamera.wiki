@@ -1,3 +1,6 @@
+## Overview
+The VRInteractive class makes inspector window for define UnityEvents in Unity and runs gaze events.
+
 ## Update()
 The update has been declared virtual so that the child objects override this class can perform common functions and make additional changes to the class.  
 Run a mouse click events automatically if the clickable object gazes for more than a certain amount of time without clicking.  
