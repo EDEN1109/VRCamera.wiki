@@ -1,5 +1,8 @@
+## Overview
+VREyeRaycaster is a class that detects objects by Raycast and runs UnityEvent according to the results. 
+
 ## EyeRaycast()
-EyeRaycast is a function that detects objects by Raycast and runs UnityEvent according to the results.  
+EyeRaycast is a key function of VREyeRaycaster.  
 
 If you are using VR such as Google Cardboard, the focus will change, so change the target point of Ray.  
 ```cs
