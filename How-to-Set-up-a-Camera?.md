@@ -14,7 +14,7 @@ Simply,
 1. Remove the existing "MainCamera"
 2. Find "Player" from the Prefabs folder
 
-![Player prefab locate](Wiki/Images/How-to-Use/PlayerLocate.png)
+![Player prefab locate](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/PlayerLocate.png)
 
 3. Add "Player" to the Scene.
 
