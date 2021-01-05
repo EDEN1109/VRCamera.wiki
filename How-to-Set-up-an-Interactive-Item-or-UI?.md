@@ -19,8 +19,8 @@ You can modify each script to give the difference between objects.
 
 1. Add VRInteractiveItem or VRInteractiveUI script to your items.
  
- ![Script locate](https://drive.google.com/uc?export=download&id=1u6SdHlEAq_qcdmN3tXMHAsdIzub1G6XO) ![Script locate](https://drive.google.com/uc?export=download&id=1ei8FFNrWoT2j5_eM4KMc5Qn8XGfTVe07)
+ ![Script locate](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/interactiveItemLocate.png) ![Script locate](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/interactiveUILocate.png)
  
 2. Create or Add Events to the appropriate UnityEvents(OnReticleEnter, OnReticleStay, etc).
 
-<img src = "https://drive.google.com/uc?export=download&id=19I2FvB_XSB2OqH2XtPhOHRmQN5Zihgkf" width="40%"> <img src = "https://drive.google.com/uc?export=download&id=1nwVtUebbHDk5x3LsNfxGSyPdU0EyAsIr" width="40%">
+<img src = "https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/interactiveItem.png" width="40%"> <img src = "https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/interactiveUI.png" width="40%">
