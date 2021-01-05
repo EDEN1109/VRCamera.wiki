@@ -43,4 +43,5 @@ private void UnityEditorSet()
 ```
 
 Call SetPlaySetting to change the value of the current platform to the changed platform, create a camera for the platform, and change it to a child of the "Player" object.  
+
 Add the platform setting code to the Player object.
