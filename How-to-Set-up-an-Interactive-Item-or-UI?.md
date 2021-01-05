@@ -8,6 +8,7 @@
 	- [Easily changeable options](https://github.com/EDEN1109/VRCamera/wiki/Easily-changeable-options)
 - [**What is the development process?**](https://github.com/EDEN1109/VRCamera/wiki/What-is-the-development-process%3F)
 
+***
 Interactive item and UI do not differ in script.
 But use different scripts that override the same parent to separate the two objects from each other.
 
