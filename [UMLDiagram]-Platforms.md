@@ -12,7 +12,7 @@ PlaygroundManager changes the camera prefab depending on the platform and sets t
 
 ## SwitchPlatforms
 SwitchPlatforms changes the platform to the selected platform.  
-If a platform change is entered, call PlaygroundManager to change the platform.
+If a platform change is entered, **call PlaygroundManager** to change the platform.
 
 
 ***
