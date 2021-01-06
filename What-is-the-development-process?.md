@@ -1,7 +1,7 @@
 ## Intuitive
 Four team members and more than 20 VR contents had to be ported to various platforms (Tablet, Mobile, Google Cardboard, PC, Web, etc.) in a short period of time (Only one week), they needed tools to understand not only developers but also designers.  
 
-So we made most of the functions controllable through UnityEvents.  
+So we made most of the functions controllable through UnityEvents or UnityEditor.  
 
 ![Example](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/exmapleUnityEvents.png)
 
