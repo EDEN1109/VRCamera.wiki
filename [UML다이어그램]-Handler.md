@@ -1,15 +1,15 @@
 ![Handler UML](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/DevProcess/UMLDiagrams/VRCamera-Handler.png)
 
 ## VRInput
-VRInput handles the user's mouse-related input.
+VRInput에서 사용자의 마우스 관련 Input을 처리합니다.  
 
 ## VREyeRaycaster
-VREyeRaycaster serves to pass input to objects with VRInteractive classes among objects hit on the Ray.  
-It also delivers mouse inputs based on RecicleEnter, Stay, Exit based on Raycast, as well as the mouse input processed by VRInput.
+VREyeRaycaster는 Ray에 충돌한 객체 중 **VRInteractive 스크립트를 지닌 객체에게 Input을 전달**하는 역할을 합니다.  
+Raycast를 기반으로 한 ReticleEnter, Stay, Exit 뿐만 아니라 **VRInput에서 처리한 마우스 Input을 기반으로 마우스 입력을 전달**하기도 합니다.  
 
 ## Reticle
-Reticle manages to show the Reticle when user gaze at the object, and to initialize and hide when user stop gazing.  
-If user stare at the object for a long time and the Reticle are full, run the object's ReticleFullFilled with the VRInteractive class of the object user is gazing.
+Reticle은 객체를 응시했을 때 Reticle(조준점)이 보여지고, 차오르는 것과 응시를 그만두었을 때 Reticle(조준점)이 초기화되고 사라지는 것을 관리합니다.  
+객체를 충분히 오랜 시간 응시하여 Reticle(조준점)이 모두 차올랐을 때, **바라보고 있는 VRInteractive 스크립트를 지닌 객체의 ReticleFullFilled 이벤트를 실행**시킵니다. 
 
 ***
 > Content
