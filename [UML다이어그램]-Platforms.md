@@ -1,18 +1,18 @@
 ![Platforms UML](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/DevProcess/UMLDiagrams/VRCamera-Platforms.png)
 
 ## PlatformsSetting
-PlatformsSetting defines the variables used to operate the platforms.  
-- **GyroPlatformsSetting**, override from PlatformsSetting, controls the user's view based on a GyroPlatformsSetting.  
-   - For **TabletSetting** here, additional touch controls the view.  
-- **MousePlatformsSetting**, override from PlatformsSetting, controls the user's view based on the mouse and hides the mouse pointer on the screen.
-   - Additionally, **UnityEditorSetting** allows user to control the "Player" location through WASD.
+PlatformsSetting은 플랫폼들이 각자 조작을 정의하는데 쓰이는 변수들을 정의합니다.  
+- PlatformsSetting을 상속받은 **GyroPlatformsSetting**은 기본적으로 Gyro센서를 통해 시야를 조작합니다.  
+   - **TabletSetting**의 경우 추가적으로 터치를 통해 시야를 조작 가능합니다.  
+- PlatformsSetting을 상속받은 **MousePlatformsSetting**은 기본적으로 마우스의 움직임을 통해 시야를 조작하고 마우스 포인터를 화면에서 숨깁니다.  
+   - **UnityEditorSetting**의 경우 추가적으로 WASD를 통해 유저의 위치를 조작 가능합니다.  
 
 ## PlaygroundManager
-PlaygroundManager changes the camera prefab depending on the platform and sets the environment.
+PlaygroundManager는 플랫폼에 맞게 카메라 프리팹을 변경하고 환경을 설정합니다.  
 
 ## SwitchPlatforms
-SwitchPlatforms changes the platform to the selected platform.  
-If a platform change is entered, call PlaygroundManager to change the platform.
+SwitchPlatforms는 선택된 플랫폼으로 플랫폼을 변경합니다.  
+플랫폼 변경이 입력된 경우, **PlaygroundManager를 호출**하여 플랫폼을 변경합니다.
 
 ***
 > Content
