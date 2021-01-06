@@ -1,5 +1,9 @@
 ## Intuitive
-Four team members and more than 20 VR contents had to be ported to various platforms (Tablet, Mobile, Google Cardboard, PC, Web, etc.) in a short period of time (Only one week), they needed tools to understand not only developers but also designers.
+Four team members and more than 20 VR contents had to be ported to various platforms (Tablet, Mobile, Google Cardboard, PC, Web, etc.) in a short period of time (Only one week), they needed tools to understand not only developers but also designers.  
+
+So we made most of the functions controllable through UnityEvents.  
+
+![Example](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/exmapleUnityEvents.png)
 
 ## Universally Available And Expandable Software
 We did not know what functions would be required for each content, so it had to be **universally available** and **expandable** was also an important factor.
