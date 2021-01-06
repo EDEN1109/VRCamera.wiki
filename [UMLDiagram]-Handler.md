@@ -9,7 +9,7 @@ It also delivers mouse inputs based on RecicleEnter, Stay, Exit based on Raycast
 
 ## Reticle
 Reticle manages to show the Reticle when user gaze at the object, and to initialize and hide when user stop gazing.  
-If user stare at the object for a long time and the Reticle are full, **run the object's ReticleFullFilled Event with the VRInteractive script of the object user is gazing**.   
+If user gaze at the object for a long time and the Reticle are full, **run the object's ReticleFullFilled Event with the VRInteractive script of the object user is gazing**.   
 
 
 ***
