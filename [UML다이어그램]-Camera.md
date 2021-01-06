@@ -1,6 +1,8 @@
 ![Camera UML](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/DevProcess/UMLDiagrams/VRCamera-Camera.png)
 
-Each class performs its own independent tasks and does not interact with the other classes.
+각각의 class들은 독립된 기능을 수행합니다. 그리고 class들 끼리 서로 상호작용 하지 않습니다.  
+
+CameraFieldView는 Camera의 FOV를 조절하고, DpCanvasScaler는 VR Mask의 크기를 화면에 맞춰 조절합니다.  
 
 ***
 > Content
