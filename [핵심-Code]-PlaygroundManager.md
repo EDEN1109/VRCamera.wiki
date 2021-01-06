@@ -1,10 +1,10 @@
 ## Overview
-PlaygroundManager is a class that manages platform statues and main camera, various settings for the camera.  
-Prefab of platforms and Transform of players are pre-assigned before running through SerializeField for optimization.
+PlaygroundManager는 플랫폼 상태와 메인 카메라, 그외 다양한 카메라 세팅을 담당하는 class입니다.  
+player 및 플랫폼의 프리팹 값은 최적화를 위해 SerializeField를 통해 실행전에 미리 입력받습니다.  
 
 ## SwitchPlatform(Platforms switchPlatform)
-Delete the existing platform's Setting Code to create the entered platform.  
-Call SetPlaySetting to change the value of the current platform to the changed platform, It run (PlatformName)Set Function.  
+지금 존재하는 (PlatformName)Setting 스크립트를 삭제하고 입력된 플랫폼의 (PlatformName)Setting 스크립트를 생성합니다.  
+현재 플랫폼 값을 변경된 플랫폼으로 변경하기 위해 SetPlaySetting을 호출합니다. 이때 SetPlaySetting가 (PlatformName)Set 함수를 호출하게 됩니다.  
 ```cs
 public void SwitchPlatform(Platforms switchPlatform)
 {
@@ -37,9 +37,9 @@ public void SwitchPlatform(Platforms switchPlatform)
 ```
 
 ## (PlatformName)Set()
-(PlatformName)Set Function creates a camera for the platform, and changes it to a child of the "Player" object.  
+(PlatformName)Set은 플랫폼에 맞게 카메라 객체를 생성하고 "Player" 객체의 자식으로 변경하는 일을 하는 함수입니다.  
 
-And add the platform setting code to the Player object.
+그리고 (PlatformName)Setting 스크립트를 Player 객체에 추가합니다.
 
 ```cs
 private void UnityEditorSet()
