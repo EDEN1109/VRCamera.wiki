@@ -1,10 +1,11 @@
 ## Overview
-The VRInteractive class makes inspector window for define UnityEvents in Unity and runs gaze events.
+VRInteractive는 객체와 관련된 UnityEvent들를 설정할 수 있는 Inspector 창을 Unity내에 생성하고 UnityEvent를 실행하는 기능을 담당하는 class입니다.  
 
 ## Update()
-The update has been declared virtual so that the child objects override this class can perform common functions and make additional changes to the class.  
-Run a mouse click events automatically if the clickable object gazes for more than a certain amount of time without clicking.  
-It runs ReticleStay repeatedly while the object is gazing.  
+이 class를 상속받은 자식 class가 공통적인 기능을 수행하면서 추가적으로 기능을 추가할 수 있도록 Update 함수를 virtual로 선언하였습니다.  
+
+클릭이 가능한 객체가 클릭하지 않은 채로 일정시간 이상 응시된다면 자동으로 마우스 클릭을 실행합니다.  
+그리고 객체가 응시되고 있는 동안 반복적으로 ReticleStay Event를 실행합니다.  
 
 ```cs
 virtual protected void Update()
@@ -26,8 +27,8 @@ virtual protected void Update()
 ```
 
 ## Event System Functions
-The functions such as ReticleEnter and ReticleStay are all about running Invoke after changing the bool-type variables to suit the current state.  
-VREyeRaycaster determines which functions will be executed based on the input.
+ReticleEnter, ReticleStay 등의 Event를 실행시키는 함수들은 현재 상태에 맞게 bool형 변수들의 값을 변경해 준 뒤, Invoke를 실행하는 것이 전부입니다.  
+Input이나 응시 상태 등에 따른 실행여부는 VREyeRaycaster에서 판단합니다.  
 
 ```cs
 public void ReticleEnter()
