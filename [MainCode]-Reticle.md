@@ -38,7 +38,7 @@ public void stopFilling()
 ```
 
 ## Update()
-If the rising amount is greater than or equal to 1, change isFilled to true to run the reticleFullFilled function of the object being gazed.
+If the rising amount is greater than or equal to 1, change isFilled to true to run the reticleFullFilled Event of the object being gazed.
 
 ```cs
 private void Update()
