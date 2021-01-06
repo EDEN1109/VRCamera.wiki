@@ -1,9 +1,9 @@
 ![Interaction UML](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/DevProcess/UMLDiagrams/VRCamera-Interaction.png)
 
-VRInteractive is added to an object to define the behavior of the object based on the user's input.  
-VRInteractiveItem and VRInteractiveUI override abstract class VRInteractive are assigned to NoneUI objects and UI objects, respectively.
+VRInteractive는 객체에 추가되어 사용자의 Input에 따른 객체의 행동을 정의합니다.  
+추상 클래스인 VRInteractive를 상속받은 VRInteractiveItem과 VRInteractiveUI는 각각 UI가 아닌 객체와 UI인 객체에 할당됩니다.  
 
-Currently, there is no difference between VRInteractiveItem and VRInteractiv UI, and you can create and use classes according to the user's usage.
+현재로써 VRInteractiveItem와 VRInteractiveUI의 차이는 없으며, 사용자의 용도에 따라 함수를 작성하여 사용하면 됩니다.  
 
 ***
 > Content
