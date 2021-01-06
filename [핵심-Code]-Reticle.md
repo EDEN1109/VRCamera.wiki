@@ -1,9 +1,9 @@
 ## Overview
-The Reticle class manages UIs that shows gazing time to interact with objects
+Reticle은 객체를 바라봤을 때 보여지는 UI들을 담당하는 class입니다.  
 
 ## fillInTime()
-fillInTime is called when a user looks at an interactive object.  
-Initialize the amount that has been filled and change filling to true to indicate that it is being filled.  
+fillInTime은 사용자가 상호작용이 가능한 객체를 응시할 때 호출됩니다.  
+Reticle(조준점)을 채우기 시작한다는 의미이므로, 지금까지 채워진 양을 초기화하고 채워지고 있다는 의미로 filling의 값을 true로 바꿔줍니다.  
 
 ```cs
 public void fillInTime(VRInteractive interactive)
@@ -19,10 +19,10 @@ public void fillInTime(VRInteractive interactive)
 ```
 
 ## stopFilling()
-stopFilling is called when a user stops gazing at an object.  
-Set the interaction object to null and initialize the filled amount to zero.  
+stopFilling은 사용자가 객체를 응시하는 것을 멈췄을 때 호출됩니다.  
+상호작용하고 있는 객체를 저장한 변수를 null로 설정한 뒤, 지금까지 채워진 양을 0으로 초기화합니다.
 
-> The reason why fillInTime and stopFilling duplicate initialize the filled amount is that looking at the same clone object can cause problems where the filled amount is not initialized.  
+> fillInTime과 stopFilling에서 채워진 양을 중복해서 초기화해주는 이유는 프리팹이 같은 클론 객체를 바라보는 경우 차오르는 양이 초기화되지 않는 문제가 발생할 수 있기 때문입니다.  
 
 ```cs
 public void stopFilling()
@@ -38,7 +38,7 @@ public void stopFilling()
 ```
 
 ## Update()
-If the rising amount is greater than or equal to 1, change isFilled to true to run the reticleFullFilled function of the object being gazed.
+차오르는 양이 1보다 크거나 같아지면 모두 차오른 것이므로 isFilled의 값을 true로 변경하여 바라보고 있는 객체의 ReticleFullFilled 이벤트를 실행시킵니다.
 
 ```cs
 private void Update()
