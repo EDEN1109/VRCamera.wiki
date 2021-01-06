@@ -1,18 +1,18 @@
 ## Camera
-Namespace that includes classes that handle tasks related to Camera and Canvas, such as adjusting the camera's FOV to fit the set platform and adjusting the size of the VR mask to fit the screen.
+설정된 플랫폼에 맞게 카메라의 FOV 조절, 화면 크기에 맞게 VR 마스크 크기 조절 등 Camera와 Canvas에 관련된 일을 처리하는 class들이 속한 namespace입니다.  
 
 ## Handler
-Namespace to which classes handle input-related tasks, such as managing the user's input and managing the state of the aiming point(Reticle) according to the input.
+사용자의 Input을 관리, Input 상태에 따른 Reticle(조준점) 관리 등 인풋과 관련된 일을 처리하는 class들이 속한 namespace입니다.  
 
 ## Interaction
-Namespace to which classes handle the processing of users' input and interacting with objects.
+사용자의 Input을 처리하여 객체와 상호작용하는 일을 처리하는 class들이 속한 namespace입니다.  
 
 ## Platforms
-Namespace to which classes handle platform-related tasks, such as platform-specific input settings and platform changes.
+플랫폼에 맞는 Input 설정, 플랫폼 변경 등 플랫폼에 관련된 일을 처리하는 class들이 속한 namespace입니다.  
 
 ## Utils
-Namespace to which classes handle utility functions that are independent of VRCamera, such as blur effects and arrow marks.
-These namespace-related classes have a number of externally imported classes.
+흐림 효과, 화살표 표시 등 VRCamera와 무관한 유틸리티 기능을 수행하는 class들이 속한 namespace입니다.  
+해당 namespace 관련 class들은 외부에서 가져온 것이 다수 있습니다.  
 
 ***
 > Content
