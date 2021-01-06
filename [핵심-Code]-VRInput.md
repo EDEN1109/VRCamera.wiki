@@ -1,9 +1,9 @@
 ## Overview
-The VRInput class detects and runs mouse click events. 
+VRInput는 마우스 클릭 Event들을 감지하고 실행시키는 기능을 담당하는 class입니다.  
 
 ## CheckInput()
 ### When Press Down
-As soon as you Press down the Fire1 button (left-click), run actions stored in OnMouseDown.  
+Fire1 버튼(기본설정-마우스 왼쪽 클릭)을 누르는 순간, OnMouseDown에 저장된 행동들을 실행합니다.  
 
 ```cs
 if (Input.GetButtonDown("Fire1"))
@@ -16,10 +16,10 @@ if (Input.GetButtonDown("Fire1"))
 ```
 
 ### When Press Up
-As soon as you Press up the Fire1 button (left-click), run actions stored in OnMouseUp.  
-And make sure it's double-click and if it's double-click, run the actions stored in OnMouseDoubleClick and reset lastMouseUpTime to zero.  
-If not double-click, run the actions stored in OnMouseClick and set lastMouseUpTime to the current time.  
-This prevents successive double-clicks.  
+Fire1 버튼(기본설정-마우스 왼쪽 클릭)을 떼는 순간, OnMouseUp에 저장된 행동들을 실행합니다.  
+그리고 더블 클릭인지 확인하여 더블 클릭이라면, 더블 클릭에 저장된 행동들을 실행하고 lastMouseUpTime을 0으로 초기화합니다.  
+만일 더블 클릭이 아니라면 클릭에 저장된 행동들을 실행하고 lastMouseUpTime을 현재 시간으로 설정합니다.  
+이를 통해 연속으로 더블 클릭되는 현상을 방지할 수 있습니다.  
 
 ```cs
 if(Input.GetButtonUp ("Fire1"))
