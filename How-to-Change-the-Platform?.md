@@ -18,11 +18,11 @@ There is two way.
 
 4. Add "VRInteractiveItem" or "VRInteractiveUI" script to Item or UI.
 5. Add Events to the appropriate UnityEvents(OnReticleEnter, OnReticleStay, etc).
-6. Set the object to the object to which "SwitchPlatforms" script was added.
+6. Set the object of the event to the object with the "SwitchPlatforms" script added.
 
 ![Set Object](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/setObjects.png)
 
-7. Set the  Event to one of the OnClick Events of "SwitchPlatforms" script.
+7. Set the event to one of the OnClick Events in the "SwitchPlatforms" script.
 
 ![Set Event](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/setInteractiveUIOnClick.png)
 
