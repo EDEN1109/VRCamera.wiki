@@ -1,10 +1,10 @@
 ## Overview
-VREyeRaycaster is a class that detects objects by Raycast and runs UnityEvent according to the results. 
+VREyeRaycaster는 Raycast를 통해 객체를 감지하고 결과에 따라 Event를 실행시키는 기능을 담당하는 class입니다.  
 
 ## EyeRaycast()
-EyeRaycast is a key function of VREyeRaycaster.  
+EyeRaycast는 VREyeRaycaster class의 핵심 함수입니다.  
 
-If you are using VR such as Google Cardboard, the focus will change, so change the target point of Ray.  
+GoogleCardboard 등 VR을 사용중이라면 초점이 달라지므로 Ray의 Reticle(조준점)의 위치를 변경시킵니다.  
 ```cs
 Ray ray = new Ray(m_Camera.position, m_Camera.forward);
 if (reticle.isVR)
@@ -13,15 +13,15 @@ if (reticle.isVR)
 }
 ```
 
-### If Raycast is hit
-If it is an interactive object and it is not a hit object on the previous frame, Show the Reticle and then starts filling.  
-It also runs a ReticleEnter event for that object.  
+### Raycast가 충돌을 감지했을 때,
+상호작용이 가능한 객체이고 이전 프레임에 충돌했던 객체가 아니라면 Reticle(조준점)을 화면에 표시한 다음 차오르기 시작합니다.  
+또한 해당 객체의 ReticleEnter 이벤트를 실행시킵니다.  
 
-If the object is not interactive, hide the reticle and initialize the amount that has been filled.  
+만일 상호작용이 불가능한 객체라면 Reticle(조준점)을 화면에서 숨긴 다음 지금까지 채운 양을 초기화합니다.  
+	
+현재 충돌한 객체가 이전에 충돌한 객체와 다르다면, 이전에 충돌한 객체를 DeactiveLastInteractible시킵니다.  
 
-If the current hit object is different from the previous hit object, Run DeactiveLastInteractive.  
-
-Save the currently hit object to lastInteractive in order not to run duplicate ReticleEnter events.  
+중복되서 ReticleEnter 이벤트를 실행시키지 않기 위해 현재 충돌한 객체를 lastInteractible에 저장합니다.  
 
 ```cs
 if (Physics.Raycast(ray, out hit, rayLength, ~exclusionLayers))
@@ -60,8 +60,9 @@ if (Physics.Raycast(ray, out hit, rayLength, ~exclusionLayers))
 }
 ```
 
-### If Raycast doesn't hit
-The previously hit object is DeactiveLastInteractive, hides the reticle from the screen, and initializes the amount that has been filled up to now.  
+### Raycast가 충돌을 감지하지 못 했을 때,
+이전에 충돌한 객체를 DeactiveLastInteractible시키고 Reticle(조준점)을 화면에서 숨긴 다음 지금까지 채운 양을 초기화합니다.  
+
 ```cs
 else
 {
@@ -77,7 +78,7 @@ else
 ```
 
 ## DeactiveLastInteractive()
-Runs the ReticleExit event for previously hit objects.  
+이전에 충돌한 객체의 ReticleExit 이벤트를 실행시킵니다.    
 
 ```cs
 private void DeactiveLastInteractible()
