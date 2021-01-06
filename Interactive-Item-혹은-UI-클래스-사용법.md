@@ -1,16 +1,16 @@
-Interactive item and UI do not differ in script.
-But use different scripts that override the same parent to separate the two objects from each other.
+Interactive item와 UI은 스크립트 상 차이가 없습니다.
+하지만 두 스크립트를 통해 item과 UI 오브젝트를 분리하여 사용할 수 있습니다.
 
-You can modify each script to give the difference between objects.
+따라서 사용자는 필요에 따라 스크립트를 작성하여 손쉽게 두 class에 차이를 줄 수 있습니다.  
 
-> The item or UI must have a collider with IsTrigger false.
-> If the item or UI doesn't have a collider, you can't add a script.
+> item 혹은 UI를 가진 객체는 반드시 collider 컴포넌트를 가지고 있어야 하며, IsTrigger 옵션은 false여야 합니다.
+> 만일 item 혹은 UI를 가질 객체가 collider 컴포넌트를 지니고 있지 않을 경우, item 혹은 UI 스크립트를 추가할 수 없습니다.
 
-1. Add VRInteractiveItem or VRInteractiveUI script to your items.
+1. VRInteractiveItem 혹은 VRInteractiveUI 스크립트를 오브젝트에 추가합니다.
  
  ![Script locate](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/interactiveItemLocate.png) ![Script locate](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/interactiveUILocate.png)
  
-2. Create or Add Events to the appropriate UnityEvents(OnReticleEnter, OnReticleStay, etc).
+2. 적절한 UnityEvents(OnReticleEnter, OnReticleStay 등)에 이벤트를 추가하거나 생성합니다.
 
 <img src = "https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/interactiveItem.png" width="40%"> <img src = "https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/interactiveUI.png" width="40%">
 
