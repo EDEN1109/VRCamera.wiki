@@ -6,7 +6,7 @@ You can modify each script to give the difference between objects.
 > The item or UI must have a collider with IsTrigger false.
 > If the item or UI doesn't have a collider, you can't add a script.
 
-1. Add VRInteractiveItem or VRInteractiveUI script to your items.
+1. Add VRInteractiveItem or VRInteractiveUI script to your objects.
  
  ![Script locate](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/interactiveItemLocate.png) ![Script locate](https://github.com/EDEN1109/VRCamera/blob/main/Wiki/Images/How-to-Use/interactiveUILocate.png)
  
