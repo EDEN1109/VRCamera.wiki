@@ -1,23 +1,23 @@
 ### OnReticleEnter
-- The central Reticle enters the object's Collider area.
+- 중앙의 Reticle(초점)이 오브젝트의 Collider에 닿았을 때 실행됩니다.
 ### OnReticleStay
-- The central Reticle stays in the object's Collider area.
+- 중앙의 Reticle(초점)이 오브젝트의 Collider에 머무르고 있을 때 실행됩니다.
 ### OnReticleExit
-- The central Reticle exits the object's Collider area.
+- 중앙의 Reticle(초점)이 오브젝트의 Collider에서 벗어났을 때 실행됩니다.
 ### OnReticleFullFilled
-- The central Reticle is now filled in the object's Collider area.
-> Mouse option is only available on PC and Unity Editor.
-> There are two types of mouse events: applied to "Player" or an object.
+- 중앙의 Reticle(초점)이 오브젝트의 Collider에 머무르며, 모두 차올랐을 때 실행됩니다.
+> 마우스 옵션은 PC와 Unity Editor 상태에서만 사용 가능합니다.
+> "Player"에 적용되는 마우스 옵션과 오브젝트에 적용되는 마우스 옵션으로, 2가지 종류의 마우스 옵션이 있습니다.
 > 
-> The contents of parentheses are for the event applied to the object.
+> 괄호 안의 내용은 오브젝트에 적용되는 마우스 옵션의 경우입니다.
 ### OnMouseClick
-- Click the mouse once (while looking at the object).
+- (오브젝트를 바라본 상태로)마우스를 한 번 클릭했을 때 실행됩니다.
 ### OnMouseDoubleClick
-- Double-click the mouse (while looking at the object).
+- (오브젝트를 바라본 상태로)마우스를 연속으로 두 번 클릭했을 때 실행됩니다.
 ### OnMouseUp
-- Release mouse click (while looking at object).
+- (오브젝트를 바라본 상태로)마우스를 클릭한 순간 실행됩니다.
 ### OnMouseDown
-- Push the mouse (while looking at the object).
+- (오브젝트를 바라본 상태로)마우스를 떼는 순간 실행됩니다.
 
 ***
 > Content
